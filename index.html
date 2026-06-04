@@ -1,126 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Influencer Connector</title>
-    <link rel="icon" href="logoimage.png" type="image/png">
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1RW91CMSRW"></script>
-    <script>
-       window.dataLayer = window.dataLayer || [];
-       function gtag(){dataLayer.push(arguments);}
-       gtag('js', new Date());
-
-       gtag('config', 'G-1RW91CMSRW');
-    </script>
- 
+  <title>Login</title>
 </head>
 <body>
 
-<header class="header">
-    <h1>InfluenceConnect</h1>
-    <nav>
-        <a href="#brands">Brands</a>
-        <a href="#influencers">Influencers</a>
-        <a href="#contact">Get Started</a>
-    </nav>
-</header>
+<h2>Login</h2>
 
-<section class="hero">
-    <h2>We connect brands with the right influencers</h2>
-    <h2>We Negotiate,You Create</h2>
-    <p>Helping brands grow through authentic influencer marketing — and helping creators get paid partnerships.</p>
-    
+<input id="username" placeholder="Username"><br><br>
+<input id="password" type="password" placeholder="Password"><br><br>
 
-    <div class="buttons">
-        <a href="#brands" class="btn primary">I’m a Brand</a>
-        <a href="#influencers" class="btn secondary">I’m an Influencer</a>
-    </div>
-</section>
+<button onclick="login()">Login</button>
 
-<section class="section" id="brands">
-    
-    <h3>For Brands</h3>
-    <p>
-        Looking to promote your product or service?  
-        We help you find influencers that match your brand, audience, and budget.
-    </p>
+<p id="error" style="color:red;"></p>
 
-    <ul>
-        <li>✔ Targeted influencer matching</li>
-        <li>✔ Micro & macro influencers</li>
-        <li>✔ Authentic brand promotion</li>
-    </ul>
+<script>
+function login() {
+  const username = document.getElementById("username").value;
+  const password = document.getElementById("password").value;
 
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSfNqQgzXUYGh-IU8y6bGqnPkJ8_MN1gfcJ0bDMew_Nf10eD-w/viewform?usp=header" class="btn primary">Submit a Campaign</a>
-
-    <section class="section" id="websites">
-    <h3>Websites for Brands</h3>
-
-    <p>
-        We help brands and businesses build modern, mobile-friendly websites
-        that attract customers and build trust online.
-    </p>
-
-    <ul>
-        <li>✔ Business & brand websites</li>
-        <li>✔ Mobile-friendly design</li>
-        <li>✔ Fast loading & modern layout</li>
-        <li>✔ Perfect for startups & small businesses</li>
-    </ul>
-
-    <p>
-        Whether you’re launching a new brand or upgrading your online presence,
-        we’ll build a website that works for your business.
-    </p>
-
-    <a href="#contact" class="btn primary">Request a Website</a>
-</section>
-
-</section>
-
-<section class="section dark" id="influencers">
-    <h3>For Influencers</h3>
-    <p>
-        Get access to paid brand collaborations — even if you’re a micro-influencer.
-    </p>
-
-    <ul>
-        <li>✔ Brand partnerships</li>
-        <li>✔ No upfront fees</li>
-        <li>✔ Fair deal negotiation</li>
-    </ul>
-
-    <a href="https://docs.google.com/forms/d/e/1FAIpQLSd2zYTySV5JW5y0Fs3is0VFJu-nPFdFYmpzJappPw3ekswI5g/viewform?usp=publish-editor" class="btn secondary">Apply as an Influencer</a>
-</section>
-<section class="section" id="contact">
-    <h3>Get Started</h3>
-    <p>
-        Ready to work with us?  
-        Contact us and we’ll take it from there.
-    </p>
-
-    <p>
-        <strong>Email:</strong>
-        <a href="mailto:influenceconnectic@gmail.com">influenceconnectic@gmail.com</a>
-    </p>
-
-    <p>
-        <strong>WhatsApp:</strong>
-        <a href="https://wa.me/27715754294" target="_blank">
-            +27 71 575 4294
-        </a>
-    </p>
-</section>
-
-
-
-<footer class="footer">
-    <p>© 2026 InfluenceConnect. All rights reserved.</p>
-</footer>
+  // change these credentials
+  if (username === "admin" && password === "1234") {
+    window.location.href = "home.html";
+  } else {
+    document.getElementById("error").innerText = "Invalid login details";
+  }
+}
+</script>
 
 </body>
 </html>
